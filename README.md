@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Replace docs/assets/banner.png with your own image (about 1280×400). Keep the same file name. -->
-<img src="docs/assets/banner.png" alt="YouTube Theme Studio" width="100%">
+<!-- <img src="docs/assets/banner.png" alt="YouTube Theme Studio" width="100%"> -->
 
 <h1>YouTube Theme Studio</h1>
 
@@ -19,8 +19,7 @@
   &nbsp;•&nbsp;
   <a href="themes/"><b>Themes</b></a>
   &nbsp;•&nbsp;
-  <a href="#-install"><b>Install</b></a>
-  &nbsp;•&nbsp;
+  <!-- <a href="#-install"><b>Install</b></a> -->
   <a href="https://github.com/t0rqopii/Yt_Skins/issues/new?template=theme_submission.yml"><b>Submit a theme</b></a>
   &nbsp;•&nbsp;
   <a href="https://github.com/t0rqopii/Yt_Skins/issues/new?template=bug_report.yml"><b>Report a bug</b></a>
@@ -39,20 +38,20 @@ YouTube gives you two themes: light and dark. **Theme Studio gives you an editor
 
 <div align="center">
 <!-- Replace docs/assets/screenshot.png with a screenshot of the studio (about 1600×900). Keep the same file name. -->
-<img src="docs/assets/screenshot.png" alt="Theme Studio editor" width="92%">
+<!-- <img src="docs/assets/screenshot.png" alt="Theme Studio editor" width="92%"> -->
 </div>
 
 <br>
 
-## 🎨 Theme showcase
+<!-- ## 🎨 Theme showcase -->
 
 Import any of these in about ten seconds. See the [full gallery](themes/) for all themes.
 
 <!-- The block below is rebuilt automatically from the themes/ folder. Don't edit it by hand. -->
 <!-- THEMES:START -->
-<p align="center"><sub><b>4</b> themes and counting</sub></p>
+<!-- <p align="center"><sub><b>4</b> themes and counting</sub></p> -->
 
-<table>
+<!-- <table>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="themes/midnight-tide/"><img src="docs/assets/theme-placeholder.png" alt="Midnight Tide" width="100%"></a>
@@ -77,53 +76,44 @@ Import any of these in about ten seconds. See the [full gallery](themes/) for al
       <br><sub>dark · pink · gradient</sub>
     </td>
   </tr>
-</table>
+</table> -->
 <!-- THEMES:END -->
-
-## ✨ Features
+- ## Features:
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**🎨 Colors.** Page, panels, text, accent, search bar and category chips.
-
-**🌀 Shader lab.** Animated WebGL backgrounds that react to your mouse.
-
-**🌌 Backgrounds.** Gradients, aurora, or your own image or video, with tint, vignette and patterns.
-
-**🧊 Glass panels.** Frosted header, sidebar, menus and search with adjustable blur.
-
-**🔤 Typography.** Fonts, spacing, case and style for each area. Built-in fonts or upload your own.
-
-**✨ Titles.** Solid, gradient or alternating colors, plus highlights.
-
-**🏷️ Branding.** Swap the logo and name, then animate them along a custom motion path.
-
-**▶️ Player.** Custom progress bar, rounded corners and an ambient glow.
-
-</td>
-<td width="50%" valign="top">
-
-**🖼️ Frames and cursor.** Glowing borders on thumbnails and avatars, plus a custom cursor.
-
-**🧹 Declutter.** Hide Shorts, comments, recommendations, view counts, end screens and scrollbars.
-
-**🧩 Element editor.** Click any part of the page and restyle it.
-
-**🐾 Extras.** A companion mascot, hover stickers and a glass search popup.
-
-**💾 Profiles.** Save up to 25 themes and switch between them on YouTube.
-
-**📦 Import and export.** Back up everything to one `.json`, or export plain CSS and JS.
-
-**🛠️ Custom CSS.** Full control when you want it.
-
-</td>
+<td align="center" valign="middle" width="14%"><img src="https://img.shields.io/badge/VISUALS-22C55E?style=for-the-badge&labelColor=1a1a1a" alt="Visuals"></td>
+<td width="29%" valign="top"><b>Colors</b><br><sub>Page, panels, text, accent, search bar, chips</sub></td>
+<td width="29%" valign="top"><b>Backgrounds</b><br><sub>Gradients, aurora, image or video, tint, vignette</sub></td>
+<td width="28%" valign="top"><b>Shader lab</b><br><sub>Animated WebGL backgrounds that react to your mouse</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/SURFACES-7c5cff?style=for-the-badge&labelColor=1a1a1a" alt="Surfaces"></td>
+<td valign="top"><b>Glass panels</b><br><sub>Frosted header, sidebar, menus with adjustable blur</sub></td>
+<td valign="top"><b>Typography</b><br><sub>Fonts, spacing, case per area, or upload your own</sub></td>
+<td valign="top"><b>Titles</b><br><sub>Solid, gradient or alternating colors, plus highlights</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/BRANDING-14b8a6?style=for-the-badge&labelColor=1a1a1a" alt="Branding"></td>
+<td valign="top"><b>Branding</b><br><sub>Swap the logo and name, animate along a motion path</sub></td>
+<td valign="top"><b>Player</b><br><sub>Custom progress bar, rounded corners, ambient glow</sub></td>
+<td valign="top"><b>Frames and cursor</b><br><sub>Glowing thumbnail and avatar borders, custom cursor</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/CONTROL-d97706?style=for-the-badge&labelColor=1a1a1a" alt="Control"></td>
+<td valign="top"><b>Declutter</b><br><sub>Hide Shorts, comments, recommendations, end screens</sub></td>
+<td valign="top"><b>Element editor</b><br><sub>Click any part of the page and restyle it</sub></td>
+<td valign="top"><b>Custom CSS</b><br><sub>Full control when you want it</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/EXTRAS-3b82f6?style=for-the-badge&labelColor=1a1a1a" alt="Extras"></td>
+<td valign="top"><b>Extras</b><br><sub>Companion mascot, hover stickers, glass search popup</sub></td>
+<td valign="top"><b>Profiles</b><br><sub>Save up to 25 themes, switch on YouTube</sub></td>
+<td valign="top"><b>Import and export</b><br><sub>One <code>.json</code> backup, or plain CSS and JS</sub></td>
 </tr>
 </table>
 
-## 📥 Install
+##  Install
 
 Works in **Chrome, Edge, Brave, Opera, Vivaldi** and other Chromium browsers.
 
@@ -142,20 +132,20 @@ Download the new zip and unzip it **over the same folder**. Then click ↻ on th
 
 </details>
 
-## 🧩 Using a theme
+##  Using a theme
 
 1. Open a theme in [`themes/`](themes/) and download its `.json` (click **Download raw file**).
 2. In the studio, go to **Export → Import backup** and pick the file.
 3. It applies right away and is saved under your profiles.
 
-## 🤝 Share your theme
+##  Share your theme
 
 Made something you like? Add it to the showcase.
 
 - **Easy:** open a [theme submission](https://github.com/t0rqopii/Yt_Skins/issues/new?template=theme_submission.yml) and attach your exported file.
 - **Pull request:** add a folder to `themes/` ([guide](CONTRIBUTING.md#share-a-theme)). Once it's merged, it shows up in the showcase automatically.
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Chrome Web Store listing
 - [ ] Firefox support
@@ -164,7 +154,7 @@ Made something you like? Add it to the showcase.
 
 Have an idea? [Request a feature](https://github.com/t0rqopii/Yt_Skins/issues/new?template=feature_request.yml).
 
-## 🛠️ Contributing
+##  Contributing
 
 Bug fixes, features and themes are all welcome. [CONTRIBUTING.md](CONTRIBUTING.md) covers running the extension locally and how the code is organised.
 
