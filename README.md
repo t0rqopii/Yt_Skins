@@ -49,9 +49,9 @@ Import any of these in about ten seconds. See the [full gallery](themes/) for al
 
 <!-- The block below is rebuilt automatically from the themes/ folder. Don't edit it by hand. -->
 <!-- THEMES:START -->
-<!-- <p align="center"><sub><b>4</b> themes and counting</sub></p> -->
+<p align="center"><sub><b>4</b> themes and counting</sub></p>
 
-<!-- <table>
+<table>
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="themes/midnight-tide/"><img src="docs/assets/theme-placeholder.png" alt="Midnight Tide" width="100%"></a>
@@ -76,7 +76,7 @@ Import any of these in about ten seconds. See the [full gallery](themes/) for al
       <br><sub>dark · pink · gradient</sub>
     </td>
   </tr>
-</table> -->
+</table>
 <!-- THEMES:END -->
 - ## Features:
 
