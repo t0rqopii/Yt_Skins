@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Replace docs/assets/banner.png with your own image (about 1280×400). Keep the same file name. -->
-<!-- <img src="docs/assets/banner.png" alt="YouTube Theme Studio" width="100%"> -->
-
 <h1>YouTube Theme Studio</h1>
 
 <p><b>Design your own YouTube. Live editor, instant apply, shareable themes.</b></p>
@@ -41,43 +38,7 @@ YouTube gives you two themes: light and dark. **Theme Studio gives you an editor
 <!-- <img src="docs/assets/screenshot.png" alt="Theme Studio editor" width="92%"> -->
 </div>
 
-<br>
 
-<!-- ## 🎨 Theme showcase -->
-
-Import any of these in about ten seconds. See the [full gallery](themes/) for all themes.
-
-<!-- The block below is rebuilt automatically from the themes/ folder. Don't edit it by hand. -->
-<!-- THEMES:START -->
-<p align="center"><sub><b>4</b> themes and counting</sub></p>
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="themes/midnight-tide/"><img src="docs/assets/theme-placeholder.png" alt="Midnight Tide" width="100%"></a>
-      <br><b><a href="themes/midnight-tide/">Midnight Tide</a></b>
-      <br><sub>dark · glass · aurora</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="themes/neon-arcade/"><img src="docs/assets/theme-placeholder.png" alt="Neon Arcade" width="100%"></a>
-      <br><b><a href="themes/neon-arcade/">Neon Arcade</a></b>
-      <br><sub>dark · neon · glow</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="themes/paper-light/"><img src="docs/assets/theme-placeholder.png" alt="Paper" width="100%"></a>
-      <br><b><a href="themes/paper-light/">Paper</a></b>
-      <br><sub>light · minimal</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="themes/sakura-dusk/"><img src="docs/assets/theme-placeholder.png" alt="Sakura Dusk" width="100%"></a>
-      <br><b><a href="themes/sakura-dusk/">Sakura Dusk</a></b>
-      <br><sub>dark · pink · gradient</sub>
-    </td>
-  </tr>
-</table>
-<!-- THEMES:END -->
 - ## Features:
 
 <table>
@@ -118,17 +79,20 @@ Import any of these in about ten seconds. See the [full gallery](themes/) for al
 Works in **Chrome, Edge, Brave, Opera, Vivaldi** and other Chromium browsers.
 
 1. Download `youtube-theme-studio-x.y.z.zip` from the [**latest release**](https://github.com/t0rqopii/Yt_Skins/releases/latest).
-2. **Unzip it** into a folder you'll keep. The browser loads the extension from that folder, so don't delete it.
+2. **Unzip it** into a folder you'll keep. The browser loads the extension from that folder, so **don't delete it**.
 3. Open `chrome://extensions` (or `edge://extensions`, `brave://extensions`).
 4. Turn on **Developer mode** in the top right.
 5. Click **Load unpacked** and pick the unzipped folder.
 6. Click the extension icon to open the studio, then refresh YouTube.
-
+```diff
+- DONT delete the folder. as extension is loaded locally.
++ update or fallback to older version as you may! find them on `Releases` Page.
+```
 <details>
 <summary><b>Updating to a new version</b></summary>
 <br>
 
-Download the new zip and unzip it **over the same folder**. Then click ↻ on the extension card in `chrome://extensions`. Your themes are kept.
+Download the new .zip file and unzip it **over the same folder**. Then click ↻ on the extension card in `chrome://extensions`. Your themes are kept.
 
 </details>
 
@@ -145,14 +109,8 @@ Made something you like? Add it to the showcase.
 - **Easy:** open a [theme submission](https://github.com/t0rqopii/Yt_Skins/issues/new?template=theme_submission.yml) and attach your exported file.
 - **Pull request:** add a folder to `themes/` ([guide](CONTRIBUTING.md#share-a-theme)). Once it's merged, it shows up in the showcase automatically.
 
-##  Roadmap
 
-- [ ] Chrome Web Store listing
-- [ ] Firefox support
-- [ ] One-click install from the gallery
-- [ ] More built-in themes
-
-Have an idea? [Request a feature](https://github.com/t0rqopii/Yt_Skins/issues/new?template=feature_request.yml).
+- Have an idea? [Request a feature](https://github.com/t0rqopii/Yt_Skins/issues/new?template=feature_request.yml).
 
 ##  Contributing
 
