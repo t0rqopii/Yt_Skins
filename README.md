@@ -1,8 +1,20 @@
-# YouTube Theme Studio
+<div align="center">
+  <img src="extension/icons/icon-128.png" width="64" height="64" alt="">
+  <h1>YouTube Theme Studio</h1>
+  <p>Make and share YouTube themes, with a live side panel and a canvas for previewing your edits.</p>
 
-Edit YouTube’s colors, typography, and layout from a live side panel or a standalone canvas. Save a few looks and switch between them whenever you want.
+  <p>
+    <a href="https://github.com/t0rqopii/Yt_Skins/stargazers"><img src="https://img.shields.io/github/stars/t0rqopii/Yt_Skins?style=flat-square&logo=github&label=Stars&labelColor=1e2534&color=f3b889" alt="GitHub stars"></a>
+    <a href="https://github.com/t0rqopii/Yt_Skins/releases/latest"><img src="https://img.shields.io/github/v/release/t0rqopii/Yt_Skins?style=flat-square&label=Release&labelColor=1e2534&color=b6ccff" alt="Latest release"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/t0rqopii/Yt_Skins?style=flat-square&label=License&labelColor=1e2534&color=cce796" alt="GPL-3.0 license"></a>
+  </p>
 
-**[Download for Chrome or Edge](https://github.com/t0rqopii/Yt_Skins/releases/latest)** · [Theme gallery](themes/) · [Editing guide](docs/effects.md)
+  <p>
+    <strong><a href="https://github.com/t0rqopii/Yt_Skins/releases/latest">Download for Chrome or Edge</a></strong>
+    &nbsp;·&nbsp; <a href="themes/">Browse themes</a>
+    &nbsp;·&nbsp; <a href="docs/effects.md">Editing guide</a>
+  </p>
+</div>
 
 ![Theme Studio canvas showing the Dusk preset, its YouTube preview, and the palette controls](docs/screenshots/theme-canvas.png)
 
@@ -19,6 +31,21 @@ Edit YouTube’s colors, typography, and layout from a live side panel or a stan
 ![Watch-page preview with Terminal title glow, an ASCII recommendation thumbnail, and effect controls](docs/screenshots/watch-effects.png)
 
 </details>
+
+## Theme gallery
+
+<table>
+  <tr>
+    <td width="50%"><a href="themes/midnight-tide/"><img src="themes/midnight-tide/preview.png" alt="Midnight Tide with deep teal panels and a dark backdrop"></a></td>
+    <td width="50%"><a href="themes/paper-light/"><img src="themes/paper-light/preview.png" alt="Paper with a warm light backdrop and terracotta accents"></a></td>
+  </tr>
+  <tr>
+    <td><a href="themes/midnight-tide/"><strong>Midnight Tide</strong></a></td>
+    <td><a href="themes/paper-light/"><strong>Paper</strong></a></td>
+  </tr>
+</table>
+
+[Browse the gallery](themes/) · [Submit a theme](https://github.com/t0rqopii/Yt_Skins/issues/new?template=theme_submission.yml)
 
 ## Install
 
