@@ -6,3 +6,12 @@ sourcesans3.woff2 — https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K
 sourceserif4-italic.woff2 — https://fonts.gstatic.com/s/sourceserif4/v15/vEFH2_tTDB4M7-auWDN0ahZJW1ge6NmXpVAHV83Bfb_US0r6aX0.woff2
 sourceserif4.woff2 — https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4.woff2
 spacegrotesk.woff2 — https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2
+
+Additional Latin WOFF2 faces are served by Google Fonts CSS. License copies are bundled alongside the files.
+https://fonts.google.com/specimen/Bungee
+https://fonts.google.com/specimen/Fraunces
+https://fonts.google.com/specimen/VT323
+https://fonts.google.com/specimen/Space+Mono
+https://fonts.google.com/specimen/Archivo+Black
+https://fonts.google.com/specimen/Silkscreen
+https://fonts.google.com/specimen/Bangers

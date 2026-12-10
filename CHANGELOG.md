@@ -4,6 +4,14 @@ All notable changes to YouTube Theme Studio. Versions follow [semantic versionin
 
 ## [Unreleased]
 
+## [8.3.0] - 2026-12-10
+
+- Edit YouTube from the standalone canvas or its live side panel, with Smart pick for titles, labels, icons, and watch controls.
+- Start a clean draft from twelve colorways or five coordinated glow presets, then save and switch named profiles.
+- Tune recommendation visibility and apply Pixelate or ASCII to thumbnails.
+- Share one theme as a portable JSON file, including referenced assets, or back up the whole profile library.
+- Organize extension code into editor, runtime, and shared modules. Package the extension, license, and editing guide from the same build command.
+
 ## [5.0.0] - 2026-11-28
 
 ### Added

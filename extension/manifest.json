@@ -1,11 +1,13 @@
 {
   "manifest_version": 3,
   "name": "YouTube Theme Studio",
-  "version": "5.0.0",
+  "version": "8.3.0",
+  "message_serialization": "structured_clone",
   "description": "Make and apply a personal YouTube theme.",
   "permissions": [
     "storage",
-    "unlimitedStorage"
+    "unlimitedStorage",
+    "sidePanel"
   ],
   "icons": {
     "16": "icons/icon-16.png",
@@ -21,29 +23,66 @@
     }
   },
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "runtime/background.js"
   },
-  "options_page": "studio.html",
+  "options_page": "canvas.html",
   "content_scripts": [
     {
       "matches": [
         "https://www.youtube.com/*"
       ],
       "js": [
-        "interactions.js",
-        "search-popup.js",
-        "selectors.js",
-        "design.js",
-        "shader.js",
-        "schema.js",
-        "effects.js",
-        "theme.js",
-        "runtime.js",
-        "content.js",
-        "companion.js",
-        "profile-switcher.js"
+        "shared/interactions.js",
+        "shared/search-popup.js",
+        "shared/selectors.js",
+        "shared/design.js",
+        "shared/shader.js",
+        "shared/navigation.js",
+        "shared/element-targets.js",
+        "shared/scoped-type.js",
+        "shared/text-paint.js",
+        "shared/schema.js",
+        "shared/effects.js",
+        "shared/title-glow.js",
+        "shared/theme.js",
+        "shared/runtime.js",
+        "runtime/live-text.js",
+        "shared/cursor-renderer.js",
+        "runtime/content.js",
+        "shared/companion.js",
+        "runtime/profile-switcher.js",
+        "shared/feed-bridge.js"
       ],
+      "run_at": "document_start",
+      "exclude_matches": [
+        "https://www.youtube.com/live_chat*"
+      ]
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/live_chat*"
+      ],
+      "js": [
+        "shared/selectors.js",
+        "shared/design.js",
+        "shared/navigation.js",
+        "shared/element-targets.js",
+        "shared/scoped-type.js",
+        "shared/text-paint.js",
+        "shared/schema.js",
+        "shared/theme.js",
+        "shared/runtime.js",
+        "runtime/chat-ink.js",
+        "runtime/live-text.js"
+      ],
+      "all_frames": true,
       "run_at": "document_start"
     }
-  ]
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "side_panel": {
+    "default_path": "canvas.html?live=1"
+  }
 }

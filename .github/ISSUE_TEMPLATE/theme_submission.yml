@@ -16,7 +16,7 @@ body:
     id: file
     attributes:
       label: Theme file
-      description: Drag your exported .json backup here (Export → Download backup). Remove profiles you don't want to share first.
+      description: Attach the .yts-theme.json file from Share theme → Download theme.
     validations: { required: true }
   - type: textarea
     id: screenshot

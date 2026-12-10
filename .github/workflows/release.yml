@@ -1,6 +1,5 @@
 name: Release
 
-# Push a tag like v4.2.0 and this builds the extension zip and publishes a GitHub Release.
 on:
   push:
     tags: ['v*']
@@ -13,40 +12,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
 
-      - name: Check tag matches manifest version
-        id: ver
+      - name: Verify release version
+        shell: bash
         run: |
-          TAG="${GITHUB_REF_NAME#v}"
-          MANIFEST=$(jq -r .version extension/manifest.json)
-          if [ "$TAG" != "$MANIFEST" ]; then
-            echo "::error::Tag v$TAG does not match manifest.json version $MANIFEST"
-            exit 1
-          fi
-          echo "version=$TAG" >> "$GITHUB_OUTPUT"
+          MANIFEST=$(node -p "require('./extension/manifest.json').version")
+          test "$GITHUB_REF_NAME" = "v$MANIFEST"
 
-      - name: Validate themes
-        run: node scripts/validate-themes.js
+      - run: npm test
+      - run: npm run themes:check
+      - run: npm run package
 
-      - name: Build zip
-        run: |
-          cd extension
-          zip -r -X "../youtube-theme-studio-${{ steps.ver.outputs.version }}.zip" . -x '.*'
-
-      - name: Pull notes from CHANGELOG
-        run: |
-          awk -v v="${{ steps.ver.outputs.version }}" '
-            $0 ~ "^## \\[?"v"\\]?" {on=1; next}
-            on && /^## / {exit}
-            on {print}
-          ' CHANGELOG.md > notes.md
-          [ -s notes.md ] || echo "See CHANGELOG.md" > notes.md
-
-      - name: Publish release
+      - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          gh release create "$GITHUB_REF_NAME" \
-            "youtube-theme-studio-${{ steps.ver.outputs.version }}.zip" \
-            --title "YouTube Theme Studio ${{ steps.ver.outputs.version }}" \
-            --notes-file notes.md
+          VERSION="${GITHUB_REF_NAME#v}"
+          awk -v heading="## [$VERSION]" '
+            index($0, heading) == 1 { found=1; next }
+            found && /^## / { exit }
+            found { print }
+          ' CHANGELOG.md > release-notes.md
+          test -s release-notes.md
+          gh release create "$GITHUB_REF_NAME" "dist/youtube-theme-studio-$VERSION.zip" \
+            --verify-tag --latest \
+            --title "YouTube Theme Studio $VERSION" \
+            --notes-file release-notes.md

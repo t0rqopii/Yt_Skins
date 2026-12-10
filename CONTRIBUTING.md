@@ -1,47 +1,46 @@
 # Contributing
 
-Thanks for helping out! There are two main ways to contribute.
+## Develop locally
 
-## Share a theme
+Use Node.js 22 or later and Chrome or Edge. Load `extension/` as an unpacked extension and reload its browser entry after changing the code. Refresh any open YouTube tabs after a runtime change.
 
-**Easy way:** open a [Theme submission](../../issues/new?template=theme_submission.yml) issue and attach your exported file.
+| Command | Purpose |
+| --- | --- |
+| `npm test` | Run the unit tests for settings, rendering, and storage. |
+| `npm run preview` | Open the canvas at `http://127.0.0.1:8765` with local browser storage. |
+| `npm run test:browser` | Exercise the canvas with the installed extension. |
+| `npm run test:extension` | Exercise the installed extension against YouTube fixtures. |
+| `npm run themes:check` | Validate the theme gallery files. |
+| `npm run package` | Build the installable ZIP in `dist/`. |
 
-**Pull request:**
+The browser suites use Playwright and open a temporary Edge profile. Install Playwright with `npm install --no-save --package-lock=false playwright`. Set `CHROME_CHANNEL=chrome` to use Chrome instead. To test an extracted release, set `YTS_EXTENSION_ROOT` to the directory containing its manifest.
 
-1. In the studio, save your theme as a profile, then go to **Export → Download backup**.
-2. Fork this repo and create `themes/<your-theme-name>/` (lowercase, dashes, e.g. `ocean-glass`).
-3. Inside it, add:
-   - `<your-theme-name>.json`: your backup, renamed. Keep only the profile for this theme in the `profiles` list, set its `id` to your folder name, and add a `meta` block at the top:
-     ```json
-     "meta": {
-       "name": "Ocean Glass",
-       "description": "One line about the look.",
-       "author": "your-github-username",
-       "tags": ["dark", "glass"],
-       "added": "2026-11-28"
-     }
-     ```
-   - `preview.png` (optional but recommended): a screenshot of YouTube with your theme on. 1280×800 or similar works best. You can also use `.jpg`, `.webp` or `.gif`.
-4. Run `node scripts/validate-themes.js` and make sure it passes.
-5. Open a PR. You don't need to edit any README: once it's merged, a GitHub Action adds your theme to the showcase automatically.
+Start with [the architecture notes](docs/architecture.md) when changing code shared by the editor and the YouTube runtime. For an extension change, include the affected workflow and verification in the pull request.
 
-> Keep theme files under 5 MB. Uploaded video or image backgrounds are stored inside the JSON and make it huge, so prefer gradient backgrounds for shared themes.
+## Submit a theme
 
-## Work on the extension
+Open a [theme submission](https://github.com/t0rqopii/Yt_Skins/issues/new?template=theme_submission.yml) and attach your export and a screenshot, or send a pull request.
 
-1. Clone the repo.
-2. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick the `extension/` folder.
-3. Make your change, then click the reload icon on the extension card and refresh YouTube.
-4. Add a line under **Unreleased** in `CHANGELOG.md`.
+1. In the extension, choose **Share theme → Download theme**.
+2. Add the export as `themes/<slug>/<slug>.json`, using a lowercase, hyphenated slug. Keep the format, version, settings, and assets from the export. Add a top-level `meta` object with a display name, description, GitHub username, tags, and a date.
 
-### Project layout
+   ```json
+   {
+     "name": "Ocean Glass",
+     "description": "Deep blue panels and mint title glow.",
+     "author": "your-github-username",
+     "tags": ["dark", "glass"],
+     "added": "2026-12-10"
+   }
+   ```
 
-| File | What it does |
-|---|---|
-| `schema.js` | Every theme setting, its default and its valid values. Start here. |
-| `theme.js` | Turns settings into the CSS injected into YouTube. |
-| `selectors.js` | YouTube element selectors. Update this when YouTube changes its markup. |
-| `content.js`, `runtime.js` | Content script that applies the theme to youtube.com. |
-| `studio.html/js/css` | The editor page. |
-| `preview*.js` | The sandboxed YouTube mock used for the live preview. |
-| `effects.js`, `companion.js`, `search-popup.js` | Optional visual effects. |
+3. Add a screenshot named `preview.png`, `preview.jpg`, `preview.webp`, or `preview.gif` in the same folder. Use imagery and fonts you can share. Keep the theme file under 5 MiB.
+4. Run `npm run themes:check` and `npm run themes:gallery`, then include the generated gallery changes in your pull request.
+
+## Release
+
+1. Update the version in `package.json` and `extension/manifest.json`. Add a matching section in [CHANGELOG.md](CHANGELOG.md).
+2. Run the tests and build the ZIP. Extract it and load the extracted folder once to verify the install path.
+3. Push the commit and a matching tag such as `v8.3.0`. The Release workflow verifies the tag, builds the ZIP, and publishes it as the GitHub release asset.
+
+Keep generated ZIPs in GitHub Releases and screenshots in `docs/screenshots/` or the associated theme folder.

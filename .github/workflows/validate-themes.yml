@@ -2,10 +2,10 @@ name: Validate themes
 
 on:
   pull_request:
-    paths: ['themes/**', 'extension/schema.js']
+    paths: ['themes/**', 'extension/shared/**', 'scripts/validate-themes.js']
   push:
     branches: [main]
-    paths: ['themes/**']
+    paths: ['themes/**', 'extension/shared/**', 'scripts/validate-themes.js']
 
 jobs:
   validate:
